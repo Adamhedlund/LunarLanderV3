@@ -14,3 +14,6 @@ CLAUDE.local.md
 
 # Konsolutskrift från träningen
 logs/*_stdout.txt
+
+# Uppgiftsbeskrivningen ska inte ligga i repot
+docs/assignment.pdf
