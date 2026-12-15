@@ -1,0 +1,25 @@
+[project]
+name = "lunarlander-assignment"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "gymnasium[box2d]>=1.4.0",
+    "imageio>=2.38.2",
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "pandas>=3.1.2",
+    "torch>=2.15.0",
+]
+
+# Hämta torch från PyTorchs CPU-index (mindre nedladdning, inget CUDA)
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu" }]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+# box2d-py behöver verktyget swig för att byggas; uv hämtar det bara till bygget
+[tool.uv.extra-build-dependencies]
+box2d-py = ["swig"]

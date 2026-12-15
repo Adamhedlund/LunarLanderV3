@@ -1,0 +1,16 @@
+# Python / uv
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Träningsresultat (modellen lämnas in via itslearning)
+models/
+videos/
+
+# Claude-filer ska aldrig pushas
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+
+# Konsolutskrift från träningen
+logs/*_stdout.txt
